@@ -1,46 +1,46 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-23T02:15:01+00:00",
+  "updatedAt": "2026-12-23T09:51:42+00:00",
   "startingCash": 1000,
   "cash": 1000.0,
   "positions": {},
   "lastProcessed": {
-    "BTC/USD": 1797987600000,
-    "ETH/USD": 1797987600000,
-    "DOGE/USD": 1797987600000
+    "BTC/USD": 1798012800000,
+    "ETH/USD": 1798012800000,
+    "DOGE/USD": 1798012800000
   },
   "prices": {
     "BTC/USD": {
-      "price": 47175.1,
-      "time": 1797987600000
+      "price": 47236.5,
+      "time": 1798012800000
     },
     "ETH/USD": {
-      "price": 1522.67,
-      "time": 1797987600000
+      "price": 1519.46,
+      "time": 1798012800000
     },
     "DOGE/USD": {
-      "price": 0.0498594,
-      "time": 1797987600000
+      "price": 0.0496251,
+      "time": 1798012800000
     }
   },
   "signals": {
     "BTC/USD": {
       "signal": "HOLD",
-      "upProbability": 0.4849,
-      "ema12": 46789.719992,
-      "ema36": 46012.004394
+      "upProbability": 0.4893,
+      "ema12": 47086.506104,
+      "ema36": 46398.971792
     },
     "ETH/USD": {
       "signal": "HOLD",
-      "upProbability": 0.4649,
-      "ema12": 1512.913317,
-      "ema36": 1497.975473
+      "upProbability": 0.4929,
+      "ema12": 1518.970033,
+      "ema36": 1505.623634
     },
     "DOGE/USD": {
       "signal": "HOLD",
-      "upProbability": 0.5223,
-      "ema12": 0.049527,
-      "ema36": 0.048595
+      "upProbability": 0.5273,
+      "ema12": 0.049488,
+      "ema36": 0.048874
     }
   },
   "trades": [],
@@ -2631,6 +2631,10 @@
     },
     {
       "time": "2026-12-23T02:15:01+00:00",
+      "value": 1000.0
+    },
+    {
+      "time": "2026-12-23T09:51:42+00:00",
       "value": 1000.0
     }
   ],
